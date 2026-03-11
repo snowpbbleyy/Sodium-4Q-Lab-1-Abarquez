@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <title>My First Website</title>
+    <meta charset="UTF-8">
+    <meta name="author" content="Adrielle Niv">
+</head>
+
+<body>
+
+<form name="checkout" action="checkout.html" onsubmit="return validateForm()">
+
+<label for="foodQueen">What's your name?</label>
+<input type="text" name="foodQueen" id="foodQueen" required>
+
+<br><br>
+
+<label>What would you like to purchase?</label>
+<br><br>
+
+<input type="number" name="cupcake" id="food_cupcake" min="1" max="100" step="1" >
+<label for="food_cupcake">Cupcake ($55)</label>
+
+<br>
+
+<input type="number" name="munchkin" id="food_munchkin" min="1" max="100" step="1" >
+<label for="food_munchkin">Munchkin ($15)</label>
+
+<br><br>
+
+<label for="money">How much money do you want to spend?</label>
+<input type="number" name="money" id="money" required min="1" max="5000" step="1">
+
+<br><br>
+
+<button type="submit">Submit</button>
+<button type="reset">Reset</button>
+
+</form>
+
+<script src="index.js"></script>
+
+</body>
+</html>
